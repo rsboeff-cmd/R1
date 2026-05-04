@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игра</title>
+</head>
+<body>
+    <div id="game"><!-- Игровая область -->
+
+        <div id="player"> </div><!-- Персонаж -->
+        <div id="ground"> </div> <!-- Земля -->
+
+    </div>
+
+<style>
+
+body {
+    background-color: rgb(255, 255, 255);/* цвет Неба*/
+    overflow: hidden;/* Убираем прокрутку*/
+    margin: 0;
+}
+
+#game{
+    position: relative;/* для абсолютных элементов*/
+    width: 100vw;
+    height: 100vh;
+}
+
+#ground{
+    position: absolute;/* абсолютное позицианирование*/
+    bottom: 0;/* Прижимаем землю к низу*/
+    width: 100%;
+    height: 100px;
+    background-image: url('https://kbt.moscow/ground.png');
+background-size: contain ;
+}
+
+
+
+#player{
+    position: absolute;
+    width: 500px;/*Ширина игрока*/
+    height: 500px;/*Высота игрока*/
+    background-image: url('https://avatars.mds.yandex.net/i?id=8cc1388781138a1f93f4963598cd8e6add8138ca-7551636-images-thumbs&n=13');
+    background-size: contain;
+    background-repeat: no-repeat;
+    bottom: 100px;
+    left: 100px;
+}
+
+</style>
+
+    <script src="https://kbt.moscow/game.js"></script>
+
+
+
+
+</body>
+</html>

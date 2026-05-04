@@ -1,0 +1,12 @@
+h1{
+background: rgb(213, 135, 233);
+height: 150px;
+border: 1px solid rgb(219, 91, 166);
+color: rgb(255, 255, 255);
+display: flex;
+align-items: center;
+}
+
+.banner1-1{
+    background-color: darkorchid;
+}
